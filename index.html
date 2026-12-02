@@ -1,35 +1,76 @@
 
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
-<title>Portfólio - Násia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Násia Machava - Portfólio</title>
 <style>
-body{font-family:Arial; margin:0; background:#fff0f5; text-align:center}
-header{background:#ff4d8d; color:white; padding:30px}
-section{background:white; margin:20px; padding:20px; border-radius:15px}
-h2{color:#ff4d8d}
+body{font-family:Arial,sans-serif;margin:0;background:#fff5f8;color:#333;text-align:center}
+header{background:#ff5c8a;color:white;padding:40px 20px}
+header img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid white}
+section{padding:30px 20px;max-width:700px;margin:auto}
+.card{background:white;padding:20px;border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,0.1);margin:15px 0}
+input,textarea{width:90%;padding:10px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#ff5c8a;color:white;border:none;padding:12px 25px;border-radius:20px;font-size:16px}
+table{margin:auto;border-collapse:collapse;width:90%}
+td,th{border:1px solid #ccc;padding:8px}
 </style>
 </head>
 <body>
+
 <header>
+<!-- SE TIVERES FOTO, MUDA O NOME AQUI EM BAIXO -->
+<img src="foto.jpg" alt="Násia Machava">
 <h1>Násia Machava</h1>
-<p>Suporte Informático</p>
+<p>Estudante de Informática | Criadora Digital</p>
+<p>Instagram: Machava nasy</p>
 </header>
+
 <section>
 <h2>Sobre Mim</h2>
-<p>Sou a Násia, formanda do curso de Suporte Informático no Instituto de Tecnologia, Engenharia e Ciências.</p>
-<p>Tenho interesse pela área da informática, comunicação e apoio técnico aos utilizadores.</p>
-<p>Gosto de aprender, trabalhar em equipa e ajudar a resolver problemas.</p>
-</section>
-<section>
+<div class="card">
+<p>Olá! Sou a Násia, tenho 17 anos, sou de Marracuene, Maputo, Moçambique.</p>
+<p>Sou estudante de Informática e apaixonada por tecnologia, design e criação de conteúdos.</p>
+</div>
+
 <h2>Habilidades</h2>
-<p>💻 Suporte Técnico | 🌐 Redes | 🛠️ Manutenção de Computadores</p>
+<div class="card">
+<p>💻 Informática | 🎨 Design | 📱 Redes Sociais | 🌐 Criação de Sites</p>
+</div>
+
+<h2>Meus Projetos</h2>
+<div class="card">
+<p><b>1. Meu Portfólio</b><br>Este site que estás a ver!</p>
+<p><b>2. Criação de Conteúdo</b><br>Vídeos e fotos para Instagram</p>
+<p><b>3. Design</b><br>Cartazes e convites</p>
+</div>
+
+<h2>Envia-me uma Mensagem</h2>
+<div class="card">
+<p>Nome:</p>
+<input type="text" placeholder="Escreva o teu nome">
+<p>Email:</p>
+<input type="email" placeholder="Escreva o teu email">
+<p>Mensagem:</p>
+<textarea placeholder="Escreve a tua mensagem"></textarea><br>
+<button>Enviar</button>
+</div>
+
+<h2>Horário de Disponibilidade</h2>
+<div class="card">
+<table>
+<tr><th>Dia</th><th>Horário</th><th>Disponível</th></tr>
+<tr><td>Segunda a Sexta</td><td>08h - 17:30h</td><td>Sim</td></tr>
+<tr><td>Sábado</td><td>09h - 12h</td><td>Sim</td></tr>
+<tr><td>Domingo</td><td>Fechado</td><td>Não</td></tr>
+</table>
+</div>
+
+<p>Estou localizada em Marracuene, Maputo, Moçambique</p>
+<p>Obrigada por visitar o meu site!</p>
 </section>
-<section>
-<h2>Contactos</h2>
-<p>Email: nasiamachava@gmail.com</p>
-<p>Matola - Moçambique</p>
-</section>
+
 </body>
 </html>
